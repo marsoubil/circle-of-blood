@@ -591,8 +591,8 @@ def render(stories, ai_used):
 
     credit = "Headlines set in 90s underground metal zine style by Gemini" if ai_used else "Original headlines shown"
     parts.append(
-        f"<div class='footer'>{credit} &middot; Health and finance items are news reports, "
-        "not medical or financial advice &middot; Printed fresh each morning</div>"
+        f"<div class='footer'>{credit} &middot; Sydney Inner West Heavy Press &middot; DROPS EVERY THURSDAY 9:00 AM &middot; Limited Print Run &middot; Got a gig? Reach out to get listed"
+        "</div>"
     )
     parts.append("</div></body></html>")
     return "".join(parts)
@@ -731,6 +731,13 @@ def main():
     stamp = datetime.date.today().isoformat()
     html_path = OUTPUT_DIR / f"gazette-{stamp}.html"
     html_path.write_text(render(stories, ai_used), encoding="utf-8")
+    (HERE / "index.html").write_text(render(stories, ai_used), encoding="utf-8")
+    try:
+        subprocess.run(["git", "add", "index.html", "gigs.txt"], cwd=HERE, check=False)
+        subprocess.run(["git", "commit", "-m", f"Issue {stamp}"], cwd=HERE, check=False)
+        pass
+    except Exception:
+        pass
     print(f"Done! Your paper: {html_path}")
 
     if args.pdf or args.do_print:
