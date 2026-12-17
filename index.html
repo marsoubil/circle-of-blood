@@ -1,0 +1,92 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><title>The Circle of Blood - Thursday, 17 December 2026</title><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Playfair+Display:wght@700;900&family=UnifrakturCook:wght@700&display=swap'><style>
+@page { size: A4 portrait; margin: 8mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+:root { --ink: #1c1a16; --paper: #f3ead2; --rule: #8a7e63; }
+body {
+  margin: 0; padding: 18px; background: #d9cfb8;
+  font-family: 'IM Fell English', 'Georgia', 'Times New Roman', serif; color: var(--ink);
+}
+a { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
+.paper {
+  max-width: 1040px; margin: 0 auto; padding: 22px 28px 26px;
+  background: var(--paper); border: 1px solid var(--rule);
+  box-shadow: 0 2px 18px rgba(60,45,20,.35);
+}
+.dateline {
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase;
+  border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); padding: 5px 2px;
+}
+.masthead {
+  font-family: 'UnifrakturCook', 'Old English Text MT', 'Georgia', serif;
+  text-align: center; font-size: 72px; line-height: 1.05; margin: 10px 0 2px; font-weight: 700;
+}
+.tagline {
+  text-align: center; font-style: italic; font-size: 14px; padding-bottom: 8px;
+  border-bottom: 4px double var(--ink); margin-bottom: 16px;
+}
+.front { display: grid; grid-template-columns: 2.1fr 1fr; gap: 22px; margin-bottom: 18px; }
+.lead { border-right: 1px solid var(--rule); padding-right: 22px; }
+.kicker {
+  display: inline-block; background: var(--accent); color: var(--paper);
+  font-family: 'Playfair Display', 'Georgia', serif; text-transform: uppercase;
+  letter-spacing: .2em; font-size: 11px; padding: 3px 10px; margin-bottom: 8px;
+}
+.lead h2 {
+  font-family: 'Playfair Display', 'Georgia', serif; font-size: 40px; line-height: 1.06;
+  margin: 2px 0 10px; text-transform: uppercase; font-weight: 900;
+}
+.lead .blurb { column-count: 2; column-gap: 22px; column-rule: 1px solid var(--rule); font-size: 16px; line-height: 1.45; text-align: justify; hyphens: auto; }
+.stoppress { background: rgba(139,30,30,.07); border-top: 4px solid var(--accent); padding: 8px 12px 4px; }
+.stoppress h3 {
+  font-family: 'Playfair Display', 'Georgia', serif; text-transform: uppercase; letter-spacing: .22em;
+  font-size: 13px; text-align: center; margin: 0 0 8px; color: var(--accent);
+}
+.brief { padding: 7px 0; border-bottom: 1px dotted var(--rule); }
+.brief:last-child { border-bottom: none; }
+.brief h5 { font-family: 'Playfair Display', 'Georgia', serif; font-size: 14.5px; line-height: 1.15; margin: 0 0 2px; text-transform: uppercase; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 10px; }
+.box { border: 1px solid var(--ink); background: rgba(255,255,255,.18); }
+.box.wide { grid-column: 1 / -1; }
+.box h3 {
+  margin: 0; background: var(--accent); color: var(--paper);
+  font-family: 'Playfair Display', 'Georgia', serif; text-transform: uppercase; letter-spacing: .28em;
+  font-size: 14px; text-align: center; padding: 6px 4px;
+}
+.box .body { padding: 8px 11px 2px; }
+.box.wide .body { column-count: 3; column-gap: 22px; column-rule: 1px solid var(--rule); }
+.story { break-inside: avoid; margin-bottom: 11px; padding-bottom: 9px; border-bottom: 1px dotted var(--rule); }
+.story:last-child { border-bottom: none; }
+.story h4 { font-family: 'Playfair Display', 'Georgia', serif; font-size: 14.5px; line-height: 1.15; margin: 0 0 3px; text-transform: uppercase; }
+.story.feature h4 { font-size: 18px; color: var(--accent); }
+.story p { margin: 0; font-size: 12.5px; line-height: 1.35; text-align: justify; hyphens: auto; }
+.cite { display: block; font-size: 10.5px; font-style: italic; color: #5a5242; margin-top: 3px; }
+.refs { border-top: 3px double var(--ink); padding-top: 8px; }
+.refs h3 { font-family: 'Playfair Display', 'Georgia', serif; text-transform: uppercase; letter-spacing: .22em; font-size: 12px; text-align: center; margin: 0 0 8px; }
+.refs ol { list-style: none; margin: 0; padding: 0; column-count: 2; column-gap: 24px; font-size: 10px; line-height: 1.35; }
+.refs li { break-inside: avoid; margin-bottom: 4px; word-break: break-word; }
+.footer { border-top: 4px double var(--ink); margin-top: 10px; padding-top: 6px; text-align: center; font-size: 10.5px; font-style: italic; }
+@media screen and (max-width: 800px) {
+  .masthead { font-size: 42px; } .lead h2 { font-size: 28px; }
+  .front, .grid { grid-template-columns: 1fr; }
+  .lead { border-right: none; padding-right: 0; }
+  .lead .blurb, .box.wide .body, .refs ol { column-count: 1; }
+}
+@media print {
+  body { background: none; padding: 0; }
+  .paper { box-shadow: none; border: none; max-width: none; padding: 0; zoom: 0.72; }
+  .masthead { font-size: 62px; }
+  .lead h2 { font-size: 34px; }
+}
+
+
+
+
+
+/* BOTTOM_GAP_TWEAK */
+@media print {
+  body { zoom: 1.12 !important; }
+}
+/* END_BOTTOM_GAP_TWEAK */
+</style></head><body><div class='paper'><div class='dateline'><span>Vol. I &middot; No. 1</span><span>Thursday, 17 December 2026</span><span>INNER WEST EDITION</span></div><div class='masthead'>The Circle of Blood</div><div class='tagline'>Sydney Inner West • Weekly Heavy News &amp; Gig Guide · By Bill Marsou</div><div class='front' style='--accent:#8b1e1e'><div class='lead'><span class='kicker'>Australian Heavy &amp; Gigs &middot; Top Story</span><h2>Mayhem And Marduk Join Forces For Australian Tour</h2><div class='blurb'>Mayhem and Marduk have joined forces for an Australian tour. Since 1984, Mayhem has stood as an enduring force in extreme music with four decades of darkness behind them. Emerging from the early years of Norwegian black metal, the outfit has faced tragedy, reinvention, and evolution. The band now reigns as masters of controlled chaos.</div><span class='cite'>&mdash; <a href='https://heavymag.com.au/mayhem-and-marduk-join-forces-for-australian-tour/'>Heavy Mag</a></span></div><aside class='stoppress'><h3>Sydney Gigs This Week</h3><div class='brief'><h5>THU 17 DEC • Local Hardcore &amp; Metal — MoshPit Bar, Erskineville</h5><span class='cite'>&mdash; Inner West Gig Guide</span></div><div class='brief'><h5>FRI 18 DEC • Live Heavy Showcase — Crowbar Sydney, Leichhardt</h5><span class='cite'>&mdash; Inner West Gig Guide</span></div><div class='brief'><h5>SAT 19 DEC • Weekend Pit Session — The Lansdowne, Chippendale</h5><span class='cite'>&mdash; Inner West Gig Guide</span></div><div class='brief'><h5>SAT 19 DEC • Heavy Live Gig — Manning Bar, Camperdown</h5><span class='cite'>&mdash; Inner West Gig Guide</span></div><div class='brief'><h5>SUN 20 DEC • Sunday Sludge &amp; Doom — The Vanguard, Newtown</h5><span class='cite'>&mdash; Inner West Gig Guide</span></div></aside></div><div class='grid'><div class='box' style='--accent:#1c1a16'><h3>Global Carnage</h3><div class='body'><div class='story feature'><h4>Voivod Prepares Next Studio Record For 2027 Release</h4><p>Guitarist Daniel &quot;Chewy&quot; Mongrain reported that Canadian metal outfit Voivod is preparing their next studio album for tentative release in 2027. The music is currently being recorded in three-song batches between tour dates.</p><span class='cite'>&mdash; <a href='https://blabbermouth.net/news/voivod-is-catching-the-rhythm-of-writing-stuff-for-next-studio-album-says-guitarist-daniel-chewy-mongrain'>Blabbermouth</a></span></div><div class='story'><h4>Paradise Lost Frontman Clarifies Band Will Not Retire In 2027</h4><p>Frontman Nick Holmes dispelled rumors, confirming that veteran British doom outfit Paradise Lost will not retire in 2027.</p><span class='cite'>&mdash; <a href='https://blabbermouth.net/news/paradise-losts-nick-holmes-confirms-band-will-not-retire-in-2027'>Blabbermouth</a></span></div><div class='story'><h4>Former Iron Maiden Drummer Nicko McBrain Reflects On Retirement</h4><p>Drummer Nicko McBrain reflected upon departing Iron Maiden&#x27;s touring lineup and his upcoming 2027 Metal Hall Of Fame induction.</p><span class='cite'>&mdash; <a href='https://blabbermouth.net/news/nicko-mcbrain-reflects-on-stepping-away-from-iron-maiden-i-miss-my-five-brothers'>Blabbermouth</a></span></div><div class='story'><h4>Geezer Butler To Head Black Sabbath Tribute In Anaheim</h4><p>Geezer Butler shall lead an all-star Black Sabbath tribute at the Anaheim Convention Center on January 28, 2027.</p><span class='cite'>&mdash; <a href='https://blabbermouth.net/news/geezer-butler-to-lead-special-black-sabbath-all-star-tribute-performance-at-2027-bass-magazine-awards-in-anaheim'>Blabbermouth</a></span></div></div></div><div class='box' style='--accent:#5c1616'><h3>Hardcore &amp; Metalcore</h3><div class='body'><div class='story feature'><h4>Sell The Heart Records Collective Honors Seaweed With New Tribute</h4><p>The Sell The Heart Records Collective performed an eight-song set of Seaweed&#x27;s melodic punk tunes at FEST 2025 in Gainesville alongside guitarist Wade Neal. The collective has since recorded tracks including &quot;Kid Candy,&quot; &quot;Losing Skin,&quot; and &quot;Squint&quot; for a tribute release.</p><span class='cite'>&mdash; <a href='https://idioteq.com/pairing-seaweed-with-new-recordings-from-the-sell-the-heart-records/'>IDIOTEQ</a></span></div><div class='story'><h4>Scene Musicians Select Top Hardcore Releases Of 2026</h4><p>Musicians from the hardcore scene have selected their favorite LPs, EPs, and demos from 2026.</p><span class='cite'>&mdash; <a href='https://www.noecho.net/lists/best-hardcore-releases-of-2026-musician-picks'>No Echo</a></span></div><div class='story'><h4>Northlane Announces United Kingdom Tour For Next Spring</h4><p>Australian outfit Northlane will return to the United Kingdom next spring to showcase their new album Anemoia.</p><span class='cite'>&mdash; <a href='https://www.kerrang.com/its-time-for-the-full-anemoia-experience-northlane-announce-uk-tour'>Kerrang!</a></span></div><div class='story'><h4>No Echo Compiles Twenty Six Hardcore Punk Releases From 2026</h4><p>A compiled list highlights twenty-six obscure hardcore punk records issued throughout the year 2026.</p><span class='cite'>&mdash; <a href='https://www.noecho.net/lists/best-hardcore-releases-from-2026'>No Echo</a></span></div></div></div><div class='box' style='--accent:#3d2b1f'><h3>New Releases &amp; Riffs</h3><div class='body'><div class='story feature'><h4>Seven Kingdoms Debuts New Video For Single Five Tones</h4><p>Power metal outfit Seven Kingdoms has released a new single and music video entitled &quot;Five Tones.&quot; The composition questions whether mortal minds can ever truly comprehend reality.</p><span class='cite'>&mdash; <a href='https://www.decibelmagazine.com/2026/12/15/video-premiere-seven-kingdoms-five-tones/'>Metal Hammer</a></span></div><div class='story'><h4>Death Metal Tribute To King Diamond Streamed In Full</h4><p>A falsetto-free compilation of King Diamond and Mercyful Fate covers has been made available for streaming under the title The King&#x27;s Curse.</p><span class='cite'>&mdash; <a href='https://www.decibelmagazine.com/2026/12/16/full-album-stream-various-artists-the-kings-curse-death-metal-tribute-to-king-diamond/'>Metal Hammer</a></span></div><div class='story'><h4>Australian Deathgrind Outfit Resin Tomb Premieres Celestial Delirium</h4><p>Australian deathgrind group Resin Tomb has premiered a new musical selection entitled Celestial Delirium.</p><span class='cite'>&mdash; <a href='https://www.decibelmagazine.com/2026/12/15/track-premiere-resin-tomb-celestial-delirium/'>Metal Hammer</a></span></div><div class='story'><h4>Udo Dirkschneider Discusses Twentieth Album And Upcoming Autobiography</h4><p>Metal veteran Udo Dirkschneider reflected upon reaching age seventy-five, his twentieth album, and his forthcoming autobiography. The vocalist also shared his secrets regarding musical longevity and his plans for 2027.</p><span class='cite'>&mdash; <a href='https://www.decibelmagazine.com/2026/12/16/qa-udo-dirkschneider-on-his-20th-album-his-autobiography-and-turning-75/'>Metal Hammer</a></span></div></div></div></div><div class='footer'>Headlines set in 90s underground metal zine style by Gemini &middot; Drops Thu 9:00 AM · https://github.com</div></div></body></html>
